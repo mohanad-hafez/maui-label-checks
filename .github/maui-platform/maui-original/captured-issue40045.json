@@ -1,0 +1,36 @@
+{
+  "number": 40045,
+  "title": "Build Error Using Implicit XAML Namespaces",
+  "body": "### Description\n\nTrying implicit namespaces in XAML targeting .NET 10 from the .NET11 RC3 SDK I created a MAUI app using Visual Studio and added this to its project file:\n\n``` XML\n\t\n\t\n\t\t$(DefineConstants);MauiAllowImplicitXmlnsDeclaration\n\t\ttrue\n\t\n```\nIt would still build and run via Visual Studio but building it from the command line failed with\n```\n error CA2252 - Using &#39;AllowImplicitXmlnsDeclarationAttribute&#39; requires opting into preview features.\n```\nThe command line in my example was:\n```\ndotnet build -f net10.0-windows10.0.19041.0 -c Debug\n```\n\n\n\n### Steps to Reproduce\n\n1. Create a file new .NET MAUI App targeting .NET 10\n2. Insert the extra lines above in the project file to enable implicit namespaces in XAML\n3. Use Visual Studio to create a debug build and run it on Windows, this should work fine\n5. Try building it from the command line with `dotnet build -f net10.0-windows10.0.19041.0 -c Debug` thi should fail with a syntax error on a generated file.\n\nMy test app was called MauiApp4, here&#39;s what it looked like in Visual Studio\n\n<img width=\"1072\" height=\"571\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/35aae584-6cf9-4051-bfac-8a6268c999f4\"/>\n\n### Link to public reproduction project repository\n\n_No response_\n\n### Version with bug\n\n11.0.0-rc.2\n\n### Is this a regression from previous behavior?\n\nNot sure, did not test other versions\n\n### Last version that worked well\n\nUnknown/Other\n\n### Affected platforms\n\nWindows, I was *not* able test on other platforms\n\n### Affected platform versions\n\nWindows 11\n\n### Did you find any workaround?\n\nNo\n\n### Relevant log output\n\n```shell\n\n```",
+  "state": "open",
+  "html_url": "https://github.com/dotnet/maui/issues/40045",
+  "user": {
+    "login": "david-maw",
+    "id": 12423046,
+    "profile_url": "https://github.com/david-maw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/12423046?v=4"
+  },
+  "author_association": "NONE",
+  "labels": [
+    "t/bug"
+  ],
+  "reactions": {
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "confused": 0,
+    "heart": 0,
+    "hooray": 0,
+    "rocket": 0,
+    "eyes": 1
+  },
+  "created_at": "2026-11-08T00:43:22Z",
+  "updated_at": "2026-11-08T00:43:22Z",
+  "has_parent": false,
+  "has_children": false,
+  "closed_by_pull_requests": {
+    "total_count": 0,
+    "references": []
+  }
+}

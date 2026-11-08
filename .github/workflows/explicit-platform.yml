@@ -1,0 +1,38 @@
+name: Explicit platform labels
+on:
+  push:
+    branches: [replacement-explicit-platform-01]
+    paths: [.github/platform-ready]
+permissions:
+  contents: read
+concurrency:
+  group: explicit-platform-labels
+  cancel-in-progress: false
+jobs:
+  label:
+    if: github.repository == 'mohanad-hafez/maui-label-checks'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check field boundaries
+        run: node --test .github/maui-platform/maui_platform.test.cjs
+      - name: Apply explicit platform labels
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+        with:
+          retries: 0
+          script: |
+            const crypto=require('node:crypto');
+            const {applyPlatform}=require(process.env.GITHUB_WORKSPACE+'/.github/maui-platform/maui_platform.cjs');
+            await applyPlatform({github,context,issueNumber:1,expectedBodyHash:'e64f89cc88835dedeb5609b12a7cc3292908a69fb31133fa1d9fd3074fd55e7d',sha256:text=>crypto.createHash('sha256').update(text).digest('hex')});
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: platform-labels
+          path: maui-platform-result.json
+          retention-days: 14

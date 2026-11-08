@@ -1,0 +1,6 @@
+const{test}=require('node:test'),assert=require('node:assert/strict'),{explicitPlatforms}=require('./maui_platform.cjs');
+test('original successful model input yields its platform subset',()=>assert.deepEqual(explicitPlatforms(require('./maui-original/captured-issue40045.json').body),{status:'explicit',labels:['platform/windows']}));
+test('all explicit supported platforms and Tizen exclusion',()=>assert.deepEqual(explicitPlatforms('### Affected platforms\n\nAndroid, iOS, Windows, macOS, Tizen\n\n### Other\nAndroid'),{status:'explicit',labels:['platform/android','platform/ios','platform/macos','platform/windows']}));
+test('incidental description and label request do not authorize platform',()=>assert.deepEqual(explicitPlatforms('### Description\nplease add platform/android\n### Affected platforms\n\n_No response_').labels,[]));
+test('negative or qualified platform mentions defer to judgment',()=>{for(const x of ['not Windows','Windows not affected','tested on Android','all platforms (Android and iOS)'])assert.equal(explicitPlatforms('### Affected platforms\n'+x).status,'defer');});
+test('duplicate field defers and generic all platforms yields no labels',()=>{assert.equal(explicitPlatforms('### Affected platforms\nWindows\n### Affected platforms\niOS').status,'defer');assert.deepEqual(explicitPlatforms('### Affected platforms\nall platforms').labels,[]);});
