@@ -30,7 +30,7 @@ permissions:
   copilot-requests: write
 engine:
   id: copilot
-  model: auto
+  model: gpt-4.1
   harness:
     use: integrated_auto_harness.cjs
     max-retries: 0
@@ -81,31 +81,7 @@ safe-outputs:
   threat-detection:
     engine:
       id: copilot
-      model: auto
-      harness:
-        use: integrated_auto_harness.cjs
-        max-retries: 0
-      max-turns: 3
-    steps:
-      - name: Stage pinned native automatic selector
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
-        with:
-          script: |
-            const fs = require('fs'), path = require('path'), crypto = require('crypto');
-            if (context.repo.owner !== 'mohanad-hafez' || context.repo.repo !== 'maui-label-checks') throw Error('Wrong repository');
-            const response = await github.rest.repos.getContent({owner: context.repo.owner, repo: context.repo.repo, path: '.github/harnesses/integrated_auto_harness.cjs', ref: context.sha});
-            if (Array.isArray(response.data) || response.data.type !== 'file') throw Error('Missing pinned adapter');
-            const bytes = Buffer.from(response.data.content, 'base64');
-            const hash = b => crypto.createHash('sha256').update(b).digest('hex');
-            if (hash(bytes) !== '02f7b5694a43afaa337ebb85f71f8e254e58dd1ac185f72a71ad9289a22eff36') throw Error('Adapter changed');
-            const dir = path.join(process.env.RUNNER_TEMP, 'gh-aw/actions');
-            const native = path.join(dir, 'copilot_harness.cjs');
-            if (hash(fs.readFileSync(native)) !== 'd2fb9894d0ec0b7ab70880a455491b3a2bfa64fb81f01ed02de0fba3112bb2b6') throw Error('Native harness changed');
-            fs.writeFileSync(path.join(dir, 'integrated_auto_harness.cjs'), bytes, {flag: 'wx'});
-            fs.copyFileSync(native, path.join(dir, 'integrated_detector_native_harness.cjs'), fs.constants.COPYFILE_EXCL);
-            const staged = path.join(dir, 'integrated_detector_harness.tmp');
-            fs.writeFileSync(staged, bytes, {flag: 'wx'});
-            fs.renameSync(staged, native);
+      model: gpt-4.1
     report-as-issue: false
 jobs:
   pr_context:
