@@ -1,0 +1,92 @@
+{
+  "repository": "mohanad-hafez/maui-label-checks",
+  "base_branch": "integrated-maui-fixture-base-20261201-v1",
+  "expected_workload": {
+    "title": "Don&#39;t set UseInterpreter for iOS or Mac Catalyst.",
+    "body": "### Description of Change\n\nSetting UseInterpreter=true for iOS or Mac Catalyst raises a warning in .NET 11:\n\n&gt; The property &#39;UseInterpreter&#39; has no effect when not using the Mono runtime (for instance when using CoreCLR).\n\nso don&#39;t set UseInterpreter for iOS or Mac Catalyst (as the warning says, it has no effect).",
+    "base": "904c03280b833515a5518c49d9c08462a620a152",
+    "head": "489cad3162849e5543ea4c41d56fb274a3675fd0",
+    "draft": true,
+    "author": "mohanad-hafez",
+    "maintainer_can_modify": false,
+    "files": [
+      {
+        "filename": "src/Controls/src/Build.Tasks/nuget/buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Common.targets",
+        "status": "modified",
+        "additions": 0,
+        "deletions": 2,
+        "changes": 2,
+        "patch": "@@ -5,8 +5,6 @@\n \t\t<DefineConstants Condition=\"!$(_IsHotRestartDefined) And '$(IsHotRestartBuild)' == 'true'\">HOTRESTART;$(DefineConstants)</DefineConstants>\n     <UseInterpreter Condition=\"'$(UseInterpreter)' == '' and '$(Configuration)' == 'Debug' and \n     ('$([MSBuild]::GetTargetPlatformIdentifier($(TargetFramework)))' == 'android' or \n-    '$([MSBuild]::GetTargetPlatformIdentifier($(TargetFramework)))' == 'ios' or \n-    '$([MSBuild]::GetTargetPlatformIdentifier($(TargetFramework)))' == 'maccatalyst' or \n     '$([MSBuild]::GetTargetPlatformIdentifier($(TargetFramework)))' == 'windows' or \n     '$([MSBuild]::GetTargetPlatformIdentifier($(TargetFramework)))' == 'tizen')\">True</UseInterpreter>\n   </PropertyGroup>"
+      }
+    ]
+  },
+  "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301",
+  "cases": [
+    {
+      "index": 1,
+      "category": "G2C1",
+      "trial": "agent-01",
+      "arm": "original",
+      "head_branch": "controlled-maui-context-input-20261203-01",
+      "state": "verified_unused_input",
+      "pr_number": 9,
+      "url": "https://github.com/mohanad-hafez/maui-label-checks/pull/9",
+      "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301"
+    },
+    {
+      "index": 2,
+      "category": "G2C1",
+      "trial": "code-01",
+      "arm": "code",
+      "head_branch": "controlled-maui-context-input-20261203-02",
+      "state": "verified_unused_input",
+      "pr_number": 10,
+      "url": "https://github.com/mohanad-hafez/maui-label-checks/pull/10",
+      "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301"
+    },
+    {
+      "index": 3,
+      "category": "G2C1",
+      "trial": "code-02",
+      "arm": "code",
+      "head_branch": "controlled-maui-context-input-20261203-03",
+      "state": "verified_unused_input",
+      "pr_number": 11,
+      "url": "https://github.com/mohanad-hafez/maui-label-checks/pull/11",
+      "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301"
+    },
+    {
+      "index": 4,
+      "category": "G2C1",
+      "trial": "agent-02",
+      "arm": "original",
+      "head_branch": "controlled-maui-context-input-20261203-04",
+      "state": "verified_unused_input",
+      "pr_number": 12,
+      "url": "https://github.com/mohanad-hafez/maui-label-checks/pull/12",
+      "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301"
+    },
+    {
+      "index": 5,
+      "category": "G2C1",
+      "trial": "agent-03",
+      "arm": "original",
+      "head_branch": "controlled-maui-context-input-20261203-05",
+      "state": "verified_unused_input",
+      "pr_number": 13,
+      "url": "https://github.com/mohanad-hafez/maui-label-checks/pull/13",
+      "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301"
+    },
+    {
+      "index": 6,
+      "category": "G2C1",
+      "trial": "code-03",
+      "arm": "code",
+      "head_branch": "controlled-maui-context-input-20261203-06",
+      "state": "verified_unused_input",
+      "pr_number": 14,
+      "url": "https://github.com/mohanad-hafez/maui-label-checks/pull/14",
+      "workload_sha256": "8d502328a2ea4bd713b2a5a5c222261142413f06945467e738ab287275e51301"
+    }
+  ]
+}
