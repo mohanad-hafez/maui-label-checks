@@ -1,23 +1,25 @@
-name: Inclusive Heat Sensor
-on:
-  issues:
-    types: [opened, reopened]
-  issue_comment:
-    types: [created, edited]
-  pull_request_review_comment:
-    types: [created, edited]
-
-permissions:
-  contents: read
-  issues: write
-  pull-requests: write
-
-jobs:
-  detect-heat:
-    if: github.repository_owner == 'dotnet'
-    uses: jonathanpeppers/inclusive-heat-sensor/.github/workflows/comments.yml@v0.1.2
-    secrets: inherit
-    with:
-      minimizeComment: true
-      offensiveThreshold: 9
-      angerThreshold: 9
+{
+  "name": "Idle inclusive-heat-sensor.yml",
+  "on": {
+    "push": {
+      "branches": [
+        "isolated-labeler-idle-registry-20261204-v1"
+      ]
+    }
+  },
+  "permissions": {},
+  "jobs": {
+    "registration": {
+      "if": "${{ false }}",
+      "runs-on": "ubuntu-latest",
+      "steps": [
+        {
+          "run": "true"
+        }
+      ]
+    }
+  },
+  "env": {
+    "REGISTRATION_REVISION": "1"
+  }
+}

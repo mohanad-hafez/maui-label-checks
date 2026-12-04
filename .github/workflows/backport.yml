@@ -1,18 +1,25 @@
-name: Backport PR to branch
-on:
-  issue_comment:
-    types: [created]
-  schedule:
-    # once a day at 13:00 UTC to cleanup old runs
-    - cron: '0 13 * * *'
-
-permissions:
-  contents: write
-  issues: write
-  pull-requests: write
-  actions: write
-
-jobs:
-  backport:
-    if: github.repository == 'dotnet/maui'
-    uses: dotnet/arcade/.github/workflows/backport-base.yml@main
+{
+  "name": "Idle backport.yml",
+  "on": {
+    "push": {
+      "branches": [
+        "isolated-labeler-idle-registry-20261204-v1"
+      ]
+    }
+  },
+  "permissions": {},
+  "jobs": {
+    "registration": {
+      "if": "${{ false }}",
+      "runs-on": "ubuntu-latest",
+      "steps": [
+        {
+          "run": "true"
+        }
+      ]
+    }
+  },
+  "env": {
+    "REGISTRATION_REVISION": "1"
+  }
+}
