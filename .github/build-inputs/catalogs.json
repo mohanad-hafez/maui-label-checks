@@ -1,0 +1,3116 @@
+{
+  "source": [
+    {
+      "name": ":watch: Not Triaged",
+      "color": "f78fb2",
+      "description": null
+    },
+    {
+      "name": ".NET",
+      "color": "7121c6",
+      "description": "Pull requests that update .NET code"
+    },
+    {
+      "name": "[agentic-workflows]",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "[memory-leak]",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "[report",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "a11y-resolved",
+      "color": "408F8F",
+      "description": ""
+    },
+    {
+      "name": "a11y/recipes-app",
+      "color": "c5def5",
+      "description": ""
+    },
+    {
+      "name": "a11y/sf-template-app",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "agentic-threat-detected",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "agentic-workflows",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "android-shell-renderer",
+      "color": "251307",
+      "description": ""
+    },
+    {
+      "name": "Announcement",
+      "color": "CECF5D",
+      "description": ""
+    },
+    {
+      "name": "area-ai",
+      "color": "e99695",
+      "description": ""
+    },
+    {
+      "name": "area-ai-agents",
+      "color": "5319e7",
+      "description": "Copilot CLI agents, agent skills, AI-assisted development"
+    },
+    {
+      "name": "area-animation",
+      "color": "bfdadc",
+      "description": "Animation, Transitions, Transforms"
+    },
+    {
+      "name": "area-architecture",
+      "color": "f9d0c4",
+      "description": "Issues with code structure, SDK structure, implementation details"
+    },
+    {
+      "name": "area-aspire",
+      "color": "BB4F9D",
+      "description": "Work that has to do with the Aspire integration"
+    },
+    {
+      "name": "area-blazor",
+      "color": "c2e0c6",
+      "description": "Blazor Hybrid / Desktop, BlazorWebView"
+    },
+    {
+      "name": "area-button",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-collectionview",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-compatibility",
+      "color": "B8B8EA",
+      "description": "Issues related to features in the Compatibility Nuget"
+    },
+    {
+      "name": "area-controls",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-controls-activityindicator",
+      "color": "FEF2C0",
+      "description": "ActivityIndicator"
+    },
+    {
+      "name": "area-controls-border",
+      "color": "FEF2C0",
+      "description": "Border"
+    },
+    {
+      "name": "area-controls-button",
+      "color": "FEF2C0",
+      "description": "Button, ImageButton"
+    },
+    {
+      "name": "area-controls-checkbox",
+      "color": "FEF2C0",
+      "description": "CheckBox"
+    },
+    {
+      "name": "area-controls-collectionview",
+      "color": "fbca04",
+      "description": "CollectionView, CarouselView, IndicatorView"
+    },
+    {
+      "name": "area-controls-contextmenu",
+      "color": "FEF2C0",
+      "description": "ContextMenu"
+    },
+    {
+      "name": "area-controls-datepicker",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-controls-datetimepicker",
+      "color": "FEF2C0",
+      "description": "DatePicker, TimePicker"
+    },
+    {
+      "name": "area-controls-dialog",
+      "color": "FEF2C0",
+      "description": null
+    },
+    {
+      "name": "area-controls-dialogalert",
+      "color": "FEF2C0",
+      "description": "DisplayAlert, dialog"
+    },
+    {
+      "name": "area-controls-editor",
+      "color": "FEF2C0",
+      "description": "Editor"
+    },
+    {
+      "name": "area-controls-entry",
+      "color": "FEF2C0",
+      "description": "Entry"
+    },
+    {
+      "name": "area-controls-flyout",
+      "color": "FEF2C0",
+      "description": "Flyout"
+    },
+    {
+      "name": "area-controls-flyoutpage",
+      "color": "fbca04",
+      "description": "FlyoutPage"
+    },
+    {
+      "name": "area-controls-frame",
+      "color": "FEF2C0",
+      "description": "Frame"
+    },
+    {
+      "name": "area-controls-general",
+      "color": "FEF2C0",
+      "description": "General issues that span multiple controls, or common base classes such as View or Element"
+    },
+    {
+      "name": "area-controls-hybridwebview",
+      "color": "D160DC",
+      "description": "HybridWebView control"
+    },
+    {
+      "name": "area-controls-image",
+      "color": "FEF2C0",
+      "description": "Image control"
+    },
+    {
+      "name": "area-controls-label",
+      "color": "FEF2C0",
+      "description": "Label, Span"
+    },
+    {
+      "name": "area-controls-listview",
+      "color": "0E7B06",
+      "description": "ListView and TableView"
+    },
+    {
+      "name": "area-controls-map",
+      "color": "FEF2C0",
+      "description": "Map / Maps"
+    },
+    {
+      "name": "area-controls-menubar",
+      "color": "FEF2C0",
+      "description": "Desktop MenuBarItems"
+    },
+    {
+      "name": "area-controls-modal",
+      "color": "6858EE",
+      "description": ""
+    },
+    {
+      "name": "area-controls-navigation",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-controls-navigationpage",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-controls-newcontrol",
+      "color": "FEF2C0",
+      "description": "Request to add a new control"
+    },
+    {
+      "name": "area-controls-pages",
+      "color": "FEF2C0",
+      "description": "Page types"
+    },
+    {
+      "name": "area-controls-picker",
+      "color": "FEF2C0",
+      "description": "Picker"
+    },
+    {
+      "name": "area-controls-progressbar",
+      "color": "FEF2C0",
+      "description": "ProgressBar"
+    },
+    {
+      "name": "area-controls-radiobutton",
+      "color": "FEF2C0",
+      "description": "RadioButton, RadioButtonGroup"
+    },
+    {
+      "name": "area-controls-refreshview",
+      "color": "FEF2C0",
+      "description": "RefreshView"
+    },
+    {
+      "name": "area-controls-scrollview",
+      "color": "6D17C0",
+      "description": "ScrollView"
+    },
+    {
+      "name": "area-controls-searchbar",
+      "color": "FEF2C0",
+      "description": "SearchBar control"
+    },
+    {
+      "name": "area-controls-shell",
+      "color": "57F90B",
+      "description": "Shell Navigation, Routes, Tabs, Flyout"
+    },
+    {
+      "name": "area-controls-slider",
+      "color": "FEF2C0",
+      "description": "Slider"
+    },
+    {
+      "name": "area-controls-stepper",
+      "color": "FEF2C0",
+      "description": "Stepper"
+    },
+    {
+      "name": "area-controls-swipeview",
+      "color": "FEF2C0",
+      "description": "SwipeView"
+    },
+    {
+      "name": "area-controls-switch",
+      "color": "FEF2C0",
+      "description": "Switch"
+    },
+    {
+      "name": "area-controls-tabbedpage",
+      "color": "1d76db",
+      "description": "TabbedPage"
+    },
+    {
+      "name": "area-controls-titlebar",
+      "color": "39AA15",
+      "description": ""
+    },
+    {
+      "name": "area-controls-titleview",
+      "color": "FEF2C0",
+      "description": "TitleView"
+    },
+    {
+      "name": "area-controls-toolbar",
+      "color": "FEF2C0",
+      "description": "ToolBar"
+    },
+    {
+      "name": "area-controls-twopaneview",
+      "color": "FEF2C0",
+      "description": "TwoPaneView / DualScreen"
+    },
+    {
+      "name": "area-controls-webview",
+      "color": "FEF2C0",
+      "description": "WebView"
+    },
+    {
+      "name": "area-controls-window",
+      "color": "FEF2C0",
+      "description": "Window"
+    },
+    {
+      "name": "area-core",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-core-dispatching",
+      "color": "03DE6B",
+      "description": "Main/UI threads, IDispatcher, IDispatcherTimer"
+    },
+    {
+      "name": "area-core-hosting",
+      "color": "78FD5A",
+      "description": "Extensions / Hosting / AppBuilder / Startup"
+    },
+    {
+      "name": "area-core-lifecycle",
+      "color": "d7bbf7",
+      "description": "XPlat and Native UIApplicationDelegate/Activity/Window lifecycle events"
+    },
+    {
+      "name": "area-core-platform",
+      "color": "3A6203",
+      "description": "Integration with platforms"
+    },
+    {
+      "name": "area-docs",
+      "color": "0075ca",
+      "description": "Conceptual docs, API docs, Samples"
+    },
+    {
+      "name": "area-drawing",
+      "color": "efbeae",
+      "description": "Shapes, Borders, Shadows, Graphics, BoxView, custom drawing"
+    },
+    {
+      "name": "area-epic",
+      "color": "52CCB2",
+      "description": ""
+    },
+    {
+      "name": "area-essentials",
+      "color": "D4C5F9",
+      "description": "Essentials: Device, Display, Connectivity, Secure Storage, Sensors, App Info"
+    },
+    {
+      "name": "area-essentials-connectivity",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-devicedisplay",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-email",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-filepicker",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-geolocation",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-hapticfeedback",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-mediapicker",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-permissions",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-preferences",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-securestorage",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-share",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-texttospeech",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-webauth",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-fonts",
+      "color": "0e8a16",
+      "description": "Custom fonts and Font related API's"
+    },
+    {
+      "name": "area-gestures",
+      "color": "9087F3",
+      "description": "Gesture types"
+    },
+    {
+      "name": "area-graphics",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-image",
+      "color": "fccf97",
+      "description": "Image loading, sources, caching"
+    },
+    {
+      "name": "area-infrastructure",
+      "color": "c5def5",
+      "description": "CI, Maestro / Coherency, upstream dependencies/versions"
+    },
+    {
+      "name": "area-keyboard",
+      "color": "5FFB40",
+      "description": "Keyboard, soft keyboard"
+    },
+    {
+      "name": "area-label",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-layout",
+      "color": "b2ce37",
+      "description": "StackLayout, GridLayout, ContentView, AbsoluteLayout, FlexLayout, ContentPresenter"
+    },
+    {
+      "name": "area-localization",
+      "color": "476B82",
+      "description": "Localization and globalization issues"
+    },
+    {
+      "name": "area-navigation",
+      "color": "4149bf",
+      "description": "NavigationPage"
+    },
+    {
+      "name": "area-onboarding",
+      "color": "1CF2BF",
+      "description": ""
+    },
+    {
+      "name": "area-picker",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-progressbar",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-publishing",
+      "color": "2AB32B",
+      "description": "Issues with the app packaging/publishing process (ipk/apk/msix/trimming)"
+    },
+    {
+      "name": "area-refreshview",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-resizetizer",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-runtime",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-safearea",
+      "color": "ebbf66",
+      "description": "Issues/PRs that have to do with the SafeArea functionality"
+    },
+    {
+      "name": "area-setup",
+      "color": "5E9DF6",
+      "description": "Installation, setup, requirements, maui-check, workloads, platform support"
+    },
+    {
+      "name": "area-sfi",
+      "color": "d4c5f9",
+      "description": "Issues related with SFI work"
+    },
+    {
+      "name": "area-shell",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-single-project",
+      "color": "dcea59",
+      "description": "Splash Screen, Multi-Targeting, MauiFont, MauiImage, MauiAsset, Resizetizer"
+    },
+    {
+      "name": "area-templates",
+      "color": "9B3588",
+      "description": "Project templates, Item Templates for Blazor and MAUI"
+    },
+    {
+      "name": "area-testing",
+      "color": "3D6C4F",
+      "description": "Unit tests, device tests"
+    },
+    {
+      "name": "area-theme",
+      "color": "B8777C",
+      "description": "Themes, theming"
+    },
+    {
+      "name": "area-tooling",
+      "color": "f7996a",
+      "description": "XAML & C# Hot Reload, XAML Editor, Live Visual Tree, Live Preview, Debugging"
+    },
+    {
+      "name": "area-tooltips",
+      "color": "5319e7",
+      "description": ""
+    },
+    {
+      "name": "area-webview",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-windows",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "area-xaml",
+      "color": "FEF2C0",
+      "description": "XAML, CSS, Triggers, Behaviors"
+    },
+    {
+      "name": "area/infrastructure 🏗️",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "backport/approved",
+      "color": "B60205",
+      "description": "After some discussion or review, this PR or change was approved to be backported."
+    },
+    {
+      "name": "backport/NO",
+      "color": "B60205",
+      "description": "This change should not be backported. It may break customers."
+    },
+    {
+      "name": "backport/suggested",
+      "color": "B60205",
+      "description": "The PR author or issue review has suggested that the change should be backported."
+    },
+    {
+      "name": "blazor-webview2-regression",
+      "color": "b91f4d",
+      "description": "Issues possibly related to the switch to `WebView2CompositionControl` in the Blazor WPF integration"
+    },
+    {
+      "name": "blocked",
+      "color": "e99695",
+      "description": "Work that is currently blocked"
+    },
+    {
+      "name": "blocker",
+      "color": "b60205",
+      "description": "This issue/PR is currently blocking other issues/PRs"
+    },
+    {
+      "name": "build",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "ci-failure",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "ci-scan",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "ci-scan-net11",
+      "color": "ededed",
+      "description": "CI scanner findings for net11.0"
+    },
+    {
+      "name": "collectionview-cv1",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "collectionview-cv2",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "collectionview-winui-cv1",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "collectionview-winui-cv2",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "community ✨",
+      "color": "75E91A",
+      "description": "Community Contribution"
+    },
+    {
+      "name": "cookie",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "copilot",
+      "color": "8f5874",
+      "description": ""
+    },
+    {
+      "name": "Cost:L",
+      "color": "009900",
+      "description": "Work that requires one engineer up to 4 weeks"
+    },
+    {
+      "name": "Cost:M",
+      "color": "00AA00",
+      "description": "Work that requires one engineer up to 2 weeks"
+    },
+    {
+      "name": "Cost:S",
+      "color": "00CC00",
+      "description": "Work that requires one engineer up to 1 week"
+    },
+    {
+      "name": "Cost:XL",
+      "color": "007700",
+      "description": "Work that requires one engineer more than 4 weeks"
+    },
+    {
+      "name": "csi-new",
+      "color": "0052cc",
+      "description": ""
+    },
+    {
+      "name": "custom-handler",
+      "color": "2A1A7A",
+      "description": ""
+    },
+    {
+      "name": "daily-status",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "daily-status]",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "delighter",
+      "color": "E6809F",
+      "description": ""
+    },
+    {
+      "name": "delighter-sc",
+      "color": "08372F",
+      "description": ""
+    },
+    {
+      "name": "dependencies",
+      "color": "0366d6",
+      "description": "Pull requests that update a dependency file"
+    },
+    {
+      "name": "discussed",
+      "color": "848269",
+      "description": "Created by mkArtakMSFT to help with planning temporarily. It will be removed after planning is done."
+    },
+    {
+      "name": "do-not-merge",
+      "color": "B60205",
+      "description": "Don't merge this PR"
+    },
+    {
+      "name": "Epic",
+      "color": "c6415a",
+      "description": "Groups multiple user stories. Can be grouped under a theme."
+    },
+    {
+      "name": "external",
+      "color": "6AC3FC",
+      "description": ""
+    },
+    {
+      "name": "external-tfm",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "feature-blazor-auth",
+      "color": "FEF2C0",
+      "description": "Issues related to auth in Blazor"
+    },
+    {
+      "name": "feature-blazor-maui",
+      "color": "FEF2C0",
+      "description": "Issues in Blazor in .NET MAUI"
+    },
+    {
+      "name": "feature-blazor-sdk",
+      "color": "FEF2C0",
+      "description": "Issues related to Blazor and various other SDKs (Razor, iOS, Android, etc.)"
+    },
+    {
+      "name": "feature-blazor-windesktop",
+      "color": "FEF2C0",
+      "description": "Issues in Blazor in WPF or WinForms"
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.2.2",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.2.3",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.100-preview.2.3!"
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.3.2",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.3.3",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.3.5",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.4",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.100-preview.4!"
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.4.1",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.4.2",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.4.3",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.4.4",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.5",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.100-preview.5!"
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.6",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.100-preview.6!"
+    },
+    {
+      "name": "fixed-in-6.0.100-preview.7.3",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.100-preview.7.3!"
+    },
+    {
+      "name": "fixed-in-6.0.100-rc.1.7",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.100-rc.1.7!"
+    },
+    {
+      "name": "fixed-in-6.0.101-preview.10",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.101-preview.10!"
+    },
+    {
+      "name": "fixed-in-6.0.101-preview.11.3",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.101-preview.11.3!"
+    },
+    {
+      "name": "fixed-in-6.0.200-preview.12",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.200-preview.12!"
+    },
+    {
+      "name": "fixed-in-6.0.200-preview.13.2",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.200-preview.13.2!"
+    },
+    {
+      "name": "fixed-in-6.0.200-preview.14.2",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.200-preview.14.2!"
+    },
+    {
+      "name": "fixed-in-6.0.300-rc.1",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.300-rc.1!"
+    },
+    {
+      "name": "fixed-in-6.0.300-rc.2",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.300-rc.2!"
+    },
+    {
+      "name": "fixed-in-6.0.300-rc.3",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.300-rc.3!"
+    },
+    {
+      "name": "fixed-in-6.0.312",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.312!"
+    },
+    {
+      "name": "fixed-in-6.0.400",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.400!"
+    },
+    {
+      "name": "fixed-in-6.0.408",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.408!"
+    },
+    {
+      "name": "fixed-in-6.0.419",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.419!"
+    },
+    {
+      "name": "fixed-in-6.0.424",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.486",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.486 SR4!"
+    },
+    {
+      "name": "fixed-in-6.0.536",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.536 SR4.1!"
+    },
+    {
+      "name": "fixed-in-6.0.540",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.540 SR5!"
+    },
+    {
+      "name": "fixed-in-6.0.541",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.541 SR6!"
+    },
+    {
+      "name": "fixed-in-6.0.547",
+      "color": "8EA976",
+      "description": "Look for this fix in 6.0.547 SR7!"
+    },
+    {
+      "name": "fixed-in-6.0.548",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.550",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.552",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-6.0.553",
+      "color": "8EA976",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-7.0.0-rc.1.6683",
+      "color": "6FC2D9",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-7.0.0-rc.2.6866",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.0-rc.2.6866!"
+    },
+    {
+      "name": "fixed-in-7.0.100",
+      "color": "6FC2D9",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-7.0.101",
+      "color": "6FC2D9",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-7.0.49",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.49 GA!"
+    },
+    {
+      "name": "fixed-in-7.0.52",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.52 SR1.1!"
+    },
+    {
+      "name": "fixed-in-7.0.58",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.58!"
+    },
+    {
+      "name": "fixed-in-7.0.59",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.59!"
+    },
+    {
+      "name": "fixed-in-7.0.81",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.81!"
+    },
+    {
+      "name": "fixed-in-7.0.86",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.86!"
+    },
+    {
+      "name": "fixed-in-7.0.92",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.92!"
+    },
+    {
+      "name": "fixed-in-7.0.96",
+      "color": "6FC2D9",
+      "description": "Look for this fix in 7.0.96 SR8!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.1.7762",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.1.7762!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.2.7871",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.2.7871!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.3.8149",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.3.8149!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.4.8333",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.4.8333!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.5.8529",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.5.8529!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.6.8686",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.6.8686!"
+    },
+    {
+      "name": "fixed-in-8.0.0-preview.7.8842",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-preview.7.8842!"
+    },
+    {
+      "name": "fixed-in-8.0.0-rc.1.9171",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-rc.1.9171"
+    },
+    {
+      "name": "fixed-in-8.0.0-rc.2.9373",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-rc.2.9373!"
+    },
+    {
+      "name": "fixed-in-8.0.0-rc.2.9511",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.0-rc.2.9511"
+    },
+    {
+      "name": "fixed-in-8.0.10",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.100",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.100-rc.2.9530",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.100-rc.2.9530"
+    },
+    {
+      "name": "fixed-in-8.0.14",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.20",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.21",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.3",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.3"
+    },
+    {
+      "name": "fixed-in-8.0.40",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.6",
+      "color": "9777A2",
+      "description": "Look for this fix in 8.0.6 SR1!"
+    },
+    {
+      "name": "fixed-in-8.0.60",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.61",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.7",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.70",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.71",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.72",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.80",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.82",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.83",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.90",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.91",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.92",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-8.0.93",
+      "color": "9777A2",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.2.10247",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.2.10293",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.3.10457",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.4.10690",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.5.24307.10",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.6.24327.7",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-preview.7.24407.4",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-rc.1.24453.9",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.0-rc.2.24503.2",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.10",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.100-preview.1.9973",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.12",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.14",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.21",
+      "color": "C105AC",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.61",
+      "color": "CCBAE1",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-9.0.71",
+      "color": "fd30b7",
+      "description": ""
+    },
+    {
+      "name": "fixed-in-net6.0-nightly",
+      "color": "EF9D38",
+      "description": "This may be available in a nightly release!"
+    },
+    {
+      "name": "fixed-in-net7.0-nightly",
+      "color": "EF9D38",
+      "description": "This may be available in a nightly release!"
+    },
+    {
+      "name": "fixed-in-net8.0-nightly",
+      "color": "EF9D38",
+      "description": "This may be available in a nightly release!"
+    },
+    {
+      "name": "fixed-in-net9.0-nightly",
+      "color": "EF9D38",
+      "description": "This may be available in a nightly release!"
+    },
+    {
+      "name": "good first issue",
+      "color": "7057ff",
+      "description": "Good for newcomers"
+    },
+    {
+      "name": "hacktoberfest",
+      "color": "FF8200",
+      "description": "Hacktoberfest"
+    },
+    {
+      "name": "has-workaround",
+      "color": "BC2DAC",
+      "description": ""
+    },
+    {
+      "name": "help wanted",
+      "color": "008672",
+      "description": "[up-for-grabs] Good issue for external contributors"
+    },
+    {
+      "name": "high",
+      "color": "F66E34",
+      "description": "It doesn't work at all, crashes or has a big impact."
+    },
+    {
+      "name": "i/great-reporter",
+      "color": "fbca04",
+      "description": "This issue is opened by an author who is known to open high-quality issues"
+    },
+    {
+      "name": "i/regression",
+      "color": "D93F0B",
+      "description": "This issue described a confirmed regression on a currently supported version"
+    },
+    {
+      "name": "INTERNAL: Debug",
+      "color": "D4C5F9",
+      "description": "For FabricBot issue automation testing only!"
+    },
+    {
+      "name": "investigate",
+      "color": "bfe5bf",
+      "description": "The issue needs non-trivial technical investigation to determine how to move forward"
+    },
+    {
+      "name": "knowledge-base",
+      "color": "1f883d",
+      "description": "Updates generated by GitHub Knowledge Base"
+    },
+    {
+      "name": "Known Build Error",
+      "color": "b60205",
+      "description": ""
+    },
+    {
+      "name": "labs-candidate",
+      "color": "006b75",
+      "description": "Issues that could be done as independent experiments"
+    },
+    {
+      "name": "layout-absolute",
+      "color": "9F7A26",
+      "description": ""
+    },
+    {
+      "name": "layout-flex",
+      "color": "c2e0c6",
+      "description": "FlexLayout issues"
+    },
+    {
+      "name": "layout-grid",
+      "color": "02F1CB",
+      "description": ""
+    },
+    {
+      "name": "layout-relative",
+      "color": "9D5D41",
+      "description": ""
+    },
+    {
+      "name": "layout-stack",
+      "color": "8AC6DA",
+      "description": ""
+    },
+    {
+      "name": "legacy-area-a11y",
+      "color": "000000",
+      "description": "Relates to accessibility"
+    },
+    {
+      "name": "legacy-area-controls",
+      "color": "5AECD5",
+      "description": "Label, Button, CheckBox, Slider, Stepper, Switch, Picker, Entry, Editor"
+    },
+    {
+      "name": "legacy-area-desktop",
+      "color": "3D278F",
+      "description": "Windows / WinUI / Project Reunion & Mac Catalyst / macOS specifics (Menus & other Controls))"
+    },
+    {
+      "name": "legacy-area-perf",
+      "color": "EDA4F7",
+      "description": "Startup / Runtime performance"
+    },
+    {
+      "name": "MacOS26",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "material3",
+      "color": "687908",
+      "description": ""
+    },
+    {
+      "name": "megapipeline/main",
+      "color": "597D04",
+      "description": "Tags a fix needed in a scouting branch in the megapipeline"
+    },
+    {
+      "name": "megapipeline/net9.0",
+      "color": "D656DB",
+      "description": ""
+    },
+    {
+      "name": "migration-compatibility",
+      "color": "D4C5F9",
+      "description": "Xamarin.Forms to .NET MAUI Migration, Upgrade Assistant, Try-Convert"
+    },
+    {
+      "name": "needs-area-label",
+      "color": "A8F937",
+      "description": null
+    },
+    {
+      "name": "needs-breaking-change-doc-created",
+      "color": "6E7905",
+      "description": ""
+    },
+    {
+      "name": "needs-prototype",
+      "color": "000000",
+      "description": ""
+    },
+    {
+      "name": "not-regression",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "nuget",
+      "color": "bfdadc",
+      "description": "Bumps for nuget packages"
+    },
+    {
+      "name": "p/0",
+      "color": "B60205",
+      "description": "Current heighest priority issues that we are targeting for a release."
+    },
+    {
+      "name": "p/1",
+      "color": "D93F0B",
+      "description": "Work that is important, and has been scheduled for release in this or an upcoming sprint"
+    },
+    {
+      "name": "p/2",
+      "color": "E99695",
+      "description": "Work that is important, but is currently not scheduled for release"
+    },
+    {
+      "name": "p/3",
+      "color": "F9D0C4",
+      "description": "Work that is nice to have"
+    },
+    {
+      "name": "partner",
+      "color": "9DFCAF",
+      "description": "Issue or Request from a partner team"
+    },
+    {
+      "name": "partner/android",
+      "color": "9DFCAF",
+      "description": "Issues for the Android SDK"
+    },
+    {
+      "name": "partner/cat 😻",
+      "color": "9DFCAF",
+      "description": "this is an issue that impacts one of our partners or a customer our advisory team is engaged with"
+    },
+    {
+      "name": "partner/hot-reload-xaml",
+      "color": "9DFCAF",
+      "description": "Issues impacting XAML Hot Reload experiences"
+    },
+    {
+      "name": "partner/hot-reload-xaml-full-page-fixed",
+      "color": "B3D348",
+      "description": "Issues with XAML incremental hot reload that are fixed after a full page hot reload"
+    },
+    {
+      "name": "partner/ide",
+      "color": "9DFCAF",
+      "description": "IDE Related Partner issues"
+    },
+    {
+      "name": "partner/macios",
+      "color": "9DFCAF",
+      "description": "Issues for the Mac / iOS SDK"
+    },
+    {
+      "name": "partner/mono",
+      "color": "C13700",
+      "description": ""
+    },
+    {
+      "name": "partner/platform-tools",
+      "color": "9DFCAF",
+      "description": "Client Experiences Platform Tools"
+    },
+    {
+      "name": "partner/syncfusion",
+      "color": "9DFCAF",
+      "description": "Issues / PR's with Syncfusion collaboration"
+    },
+    {
+      "name": "partner/syncfusion/review",
+      "color": "D3BD76",
+      "description": ""
+    },
+    {
+      "name": "partner/tizen",
+      "color": "9DFCAF",
+      "description": "Samsung Tizen Team"
+    },
+    {
+      "name": "partner/ui-tools",
+      "color": "9DFCAF",
+      "description": ".NET UI Tools"
+    },
+    {
+      "name": "partner/webview2",
+      "color": "9DFCAF",
+      "description": "Issues depending on Edge WebView2"
+    },
+    {
+      "name": "partner/winui",
+      "color": "9DFCAF",
+      "description": "WinUI / Project Reunion"
+    },
+    {
+      "name": "perf/allocations-audit",
+      "color": "D4C5F9",
+      "description": "Findings from the 2026 allocation audit (see .github/instructions/allocations.instructions.md)"
+    },
+    {
+      "name": "perf/app-size",
+      "color": "fbca04",
+      "description": "Application Size / Trimming (sub: perf)"
+    },
+    {
+      "name": "perf/debug",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "perf/general",
+      "color": "1d76db",
+      "description": "The issue affects performance (runtime speed, memory usage, startup time, etc.) (sub: perf)"
+    },
+    {
+      "name": "perf/linker",
+      "color": "F7AAA7",
+      "description": "issues with objects being trimmed inappropriately (sub: perf)"
+    },
+    {
+      "name": "perf/memory-leak 💦",
+      "color": "865F46",
+      "description": "Memory usage grows / objects live forever (sub: perf)"
+    },
+    {
+      "name": "perf/startup-time",
+      "color": "d159a3",
+      "description": "Issues relating to startup time (sub: perf)"
+    },
+    {
+      "name": "platform/android",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "platform/ios",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "platform/linux",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "platform/maccatalyst",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "platform/macos",
+      "color": "02E17C",
+      "description": "macOS / Mac Catalyst"
+    },
+    {
+      "name": "platform/tizen",
+      "color": "02E17C",
+      "description": "Samsung Tizen Devices (TV)"
+    },
+    {
+      "name": "platform/tvos",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "platform/windows",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "potential-regression",
+      "color": "FBCA04",
+      "description": "This issue described a possible regression on a currently supported version., verification pending"
+    },
+    {
+      "name": "potential-regression-net7",
+      "color": "6BB59C",
+      "description": "This issue described a possible regression on .NET 7, verification pending"
+    },
+    {
+      "name": "Pri3",
+      "color": "0E8A16",
+      "description": null
+    },
+    {
+      "name": "Priority: 2",
+      "color": "112D88",
+      "description": ""
+    },
+    {
+      "name": "Priority:0",
+      "color": "4213F4",
+      "description": ""
+    },
+    {
+      "name": "Priority:1",
+      "color": "88975F",
+      "description": "Created by mkArtakMSFT"
+    },
+    {
+      "name": "proposal/accepted",
+      "color": "0436a0",
+      "description": ""
+    },
+    {
+      "name": "proposal/not-planned",
+      "color": "A0CB95",
+      "description": ""
+    },
+    {
+      "name": "proposal/open",
+      "color": "ccf79e",
+      "description": ""
+    },
+    {
+      "name": "proposal/underconsideration",
+      "color": "ccf79e",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview1",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview2",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview3",
+      "color": "7810BB",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview4",
+      "color": "d4c5f9",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview5",
+      "color": "A57E39",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview6",
+      "color": "D99C5D",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-preview7",
+      "color": "7A0472",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-rc1",
+      "color": "B85B67",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10-rc2",
+      "color": "A23DEC",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.0",
+      "color": "853984",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.10",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-10.0.100",
+      "color": "81709f",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.101",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-10.0.11",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-10.0.110",
+      "color": "5af106",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.120",
+      "color": "f5d925",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.130",
+      "color": "153d2b",
+      "description": null
+    },
+    {
+      "name": "regressed-in-10.0.20",
+      "color": "f1e117",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.30",
+      "color": "640a0b",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.40",
+      "color": "6124d8",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.50",
+      "color": "e975af",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.60",
+      "color": "e1394b",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.70",
+      "color": "1897ba",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.80",
+      "color": "a2957e",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-10.0.90",
+      "color": "d115af",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-11-preview1",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-preview3",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-preview4",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-preview5",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-preview6",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-preview7",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-rc1",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11-rc2",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-11.0.0",
+      "color": "d4cc35",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-11.0.10",
+      "color": "c9f324",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-11.0.20",
+      "color": "9fd0da",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-7.0.0",
+      "color": "af34bd",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-8.0.0",
+      "color": "5fc67a",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-8.0.100",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.20",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.3",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.40",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.60",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.70",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.82",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-8.0.90",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.0",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.10",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.100",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.110",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.12",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.120",
+      "color": "8323f8",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-9.0.21",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.30",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.40",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-9.0.50",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-9.0.60",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-9.0.70",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-9.0.80",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-9.0.90",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-inflight/candidate",
+      "color": "486B1E",
+      "description": ""
+    },
+    {
+      "name": "regressed-in-inflight/current",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "regressed-in-next",
+      "color": "ba9748",
+      "description": ""
+    },
+    {
+      "name": "regresssed-in-8.0.7",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "repo-status",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "report",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "repro:device-only",
+      "color": "aaaaaa",
+      "description": "Reproduces only on a physical device; not reproducible on simulator/emulator"
+    },
+    {
+      "name": "reverted",
+      "color": "D4A4EF",
+      "description": ""
+    },
+    {
+      "name": "run-all-uitests",
+      "color": "E99695",
+      "description": "Bypass smart test detection - run all UI tests"
+    },
+    {
+      "name": "s/a11y-researching",
+      "color": "C1C7EB",
+      "description": ""
+    },
+    {
+      "name": "s/agent-approved",
+      "color": "2E7D32",
+      "description": "AI agent recommends approval - PR fix is correct and optimal"
+    },
+    {
+      "name": "s/agent-changes-requested",
+      "color": "E65100",
+      "description": "AI agent recommends changes - found a better alternative or issues"
+    },
+    {
+      "name": "s/agent-fix-implemented",
+      "color": "7B1FA2",
+      "description": "PR author implemented the agent suggested fix"
+    },
+    {
+      "name": "s/agent-fix-lose",
+      "color": "FF7043",
+      "description": "Author adopted the agent's fix and it turned out to be bad"
+    },
+    {
+      "name": "s/agent-fix-pr-picked",
+      "color": "FF7043",
+      "description": "AI could not beat the PR fix - PR is the best among all candidates"
+    },
+    {
+      "name": "s/agent-fix-win",
+      "color": "66BB6A",
+      "description": "AI found a better alternative fix than the PR"
+    },
+    {
+      "name": "s/agent-gate-failed",
+      "color": "FF9800",
+      "description": "AI could not verify tests catch the bug"
+    },
+    {
+      "name": "s/agent-gate-passed",
+      "color": "4CAF50",
+      "description": "AI verified tests catch the bug (fail without fix, pass with fix)"
+    },
+    {
+      "name": "s/agent-ready-for-rerun",
+      "color": "5319E7",
+      "description": "AI review has a new PR-author comment or commit and is ready for rerun"
+    },
+    {
+      "name": "s/agent-review-in-progress",
+      "color": "FBCA04",
+      "description": "AI review is currently running for this PR"
+    },
+    {
+      "name": "s/agent-review-incomplete",
+      "color": "D93F0B",
+      "description": "AI review did not complete all expected phases"
+    },
+    {
+      "name": "s/agent-reviewed",
+      "color": "1565C0",
+      "description": "PR was reviewed by AI agent workflow (full 4-phase review)"
+    },
+    {
+      "name": "s/agent-suggestions-implemented",
+      "color": "7B1FA2",
+      "description": "Maintainer applies when PR author adopts agent's recommendation"
+    },
+    {
+      "name": "s/ai-reproduction-confirmed",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "s/ai-reproduction-failed",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "s/autopilot-fixing",
+      "color": "D93F0B",
+      "description": "MAUI Autopilot: fixing review findings or failing tests (GPT-6.2 Sol vs MAI Code 2)"
+    },
+    {
+      "name": "s/autopilot-needs-maintainer-decision",
+      "color": "B60205",
+      "description": "MAUI Autopilot stopped: a maintainer needs to decide how to continue"
+    },
+    {
+      "name": "s/autopilot-rate-limited",
+      "color": "FEF2C0",
+      "description": "MAUI Autopilot: waiting for the Copilot API rate limit to clear"
+    },
+    {
+      "name": "s/autopilot-retrying",
+      "color": "BFD4F2",
+      "description": "maui-expert-autopilot: retrying a step that failed once"
+    },
+    {
+      "name": "s/autopilot-reviewing",
+      "color": "FBCA04",
+      "description": "MAUI Autopilot: MAUI expert review in progress"
+    },
+    {
+      "name": "s/autopilot-running",
+      "color": "5319E7",
+      "description": "MAUI Autopilot loop is running; remove this label to stop it"
+    },
+    {
+      "name": "s/autopilot-testing",
+      "color": "1D76DB",
+      "description": "MAUI Autopilot: relevant UI/device tests are being selected or run"
+    },
+    {
+      "name": "s/autopilot-waiting-for-maintainer-review",
+      "color": "0E8A16",
+      "description": "MAUI Autopilot finished: expert review clean and tests passed; waiting for maintainer review"
+    },
+    {
+      "name": "s/duplicate 2️⃣",
+      "color": "cfd3d7",
+      "description": "This issue or pull request already exists"
+    },
+    {
+      "name": "s/move-to-vs-feedback",
+      "color": "e99695",
+      "description": "Tells automation to ask the person to use VS Feedback to report the issue"
+    },
+    {
+      "name": "s/needs-attention",
+      "color": "DFDA06",
+      "description": "Issue has more information and needs another look"
+    },
+    {
+      "name": "s/needs-info",
+      "color": "ffff66",
+      "description": "Issue needs more info from the author"
+    },
+    {
+      "name": "s/needs-repro",
+      "color": "CDE395",
+      "description": "Attach a solution or code which reproduces the issue"
+    },
+    {
+      "name": "s/needs-verification",
+      "color": "B323BE",
+      "description": "Indicates that this issue needs initial verification before further triage will happen"
+    },
+    {
+      "name": "s/no-recent-activity",
+      "color": "fef2c0",
+      "description": "Issue has had no recent activity"
+    },
+    {
+      "name": "s/no-repro",
+      "color": "41AA14",
+      "description": "Can no longer be reproduced on latest"
+    },
+    {
+      "name": "s/not on roadmap",
+      "color": "ffffff",
+      "description": "This will not be worked on"
+    },
+    {
+      "name": "s/not-a-bug",
+      "color": "e4e669",
+      "description": "This isn't actually a bug, or is working as expected"
+    },
+    {
+      "name": "s/pr-needs-author-input",
+      "color": "FBCA04",
+      "description": "PR needs an update from the author"
+    },
+    {
+      "name": "s/question ?",
+      "color": "d876e3",
+      "description": "Further information is requested"
+    },
+    {
+      "name": "s/triaged",
+      "color": "2C25C0",
+      "description": "Issue has been reviewed"
+    },
+    {
+      "name": "s/triaged]",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "s/try-latest-version",
+      "color": "7EB40D",
+      "description": "Please try to reproduce the potential issue on the latest public version"
+    },
+    {
+      "name": "s/verified",
+      "color": "F82368",
+      "description": "Verified / Reproducible Issue ready for Engineering Triage"
+    },
+    {
+      "name": "scenario-day",
+      "color": "AEA579",
+      "description": ""
+    },
+    {
+      "name": "shell-flyout",
+      "color": "006B75",
+      "description": ""
+    },
+    {
+      "name": "shell-search-handler",
+      "color": "006B75",
+      "description": ""
+    },
+    {
+      "name": "stale",
+      "color": "D20B63",
+      "description": "Indicates a stale issue/pr and will be closed soon"
+    },
+    {
+      "name": "status",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "status-report",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "Status:Committed",
+      "color": "1D76DB",
+      "description": ""
+    },
+    {
+      "name": "Status:Completed",
+      "color": "1D76DB",
+      "description": ""
+    },
+    {
+      "name": "Status:Cut",
+      "color": "1D76DB",
+      "description": ""
+    },
+    {
+      "name": "Status:InProgress",
+      "color": "1D76DB",
+      "description": ""
+    },
+    {
+      "name": "Status:Proposed",
+      "color": "1D76DB",
+      "description": ""
+    },
+    {
+      "name": "t/a11y",
+      "color": "000000",
+      "description": "Relates to accessibility"
+    },
+    {
+      "name": "t/breaking 💥",
+      "color": "dda775",
+      "description": ""
+    },
+    {
+      "name": "t/bug",
+      "color": "d73a4a",
+      "description": "Something isn't working"
+    },
+    {
+      "name": "t/build",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "t/desktop",
+      "color": "e99695",
+      "description": "The issue relates to desktop scenarios (MacOS/MacCatalyst/Windows/WinUI/WinAppSDK)"
+    },
+    {
+      "name": "t/docs 📝",
+      "color": "ABC15F",
+      "description": ""
+    },
+    {
+      "name": "t/enhancement",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "t/enhancement ☀️",
+      "color": "a2eeef",
+      "description": "New feature or request"
+    },
+    {
+      "name": "t/housekeeping ♻︎",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "t/native-embedding",
+      "color": "094440",
+      "description": ""
+    },
+    {
+      "name": "t/perf/9.0.40",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "t/perf/9.0.90",
+      "color": "22b6ac",
+      "description": ""
+    },
+    {
+      "name": "t/use-newer-native-api",
+      "color": "DCC993",
+      "description": "Switch to use newer native API's"
+    },
+    {
+      "name": "Task",
+      "color": "fbca04",
+      "description": "neither bug nor feature but something that needs to be done in support of either"
+    },
+    {
+      "name": "test-failure",
+      "color": "ededed",
+      "description": null
+    },
+    {
+      "name": "test-flight",
+      "color": "0e8a16",
+      "description": ""
+    },
+    {
+      "name": "testing-categories",
+      "color": "D93F0B",
+      "description": ""
+    },
+    {
+      "name": "testing-flakiness",
+      "color": "771013",
+      "description": ""
+    },
+    {
+      "name": "testing-green-ci",
+      "color": "B60205",
+      "description": ""
+    },
+    {
+      "name": "testing-infrastructure",
+      "color": "0E8A16",
+      "description": "Issue relating to testing infrastructure"
+    },
+    {
+      "name": "testing-legacy-ui-tests",
+      "color": "D93F0B",
+      "description": "Issues/PRs that are associated with transitioning our legacy UI Tests to Appium"
+    },
+    {
+      "name": "testing-manual",
+      "color": "0E8A16",
+      "description": ""
+    },
+    {
+      "name": "testing-missing-tests",
+      "color": "D93F0B",
+      "description": ""
+    },
+    {
+      "name": "testing-reenable",
+      "color": "B60205",
+      "description": ""
+    },
+    {
+      "name": "Theme",
+      "color": "800080",
+      "description": "Groups multiple epics."
+    },
+    {
+      "name": "tutorials",
+      "color": "0e8a16",
+      "description": ""
+    },
+    {
+      "name": "untriaged",
+      "color": "bfdadc",
+      "description": null
+    },
+    {
+      "name": "User Story",
+      "color": "0e8a16",
+      "description": "A single user-facing feature. Can be grouped under an epic."
+    },
+    {
+      "name": "version/android-12",
+      "color": "AE52BF",
+      "description": ""
+    },
+    {
+      "name": "version/android-13",
+      "color": "50D28A",
+      "description": ""
+    },
+    {
+      "name": "version/android-14",
+      "color": "94D6E9",
+      "description": "Issues/PRs that are specific to Android 14 / API 34"
+    },
+    {
+      "name": "version/android-15",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "version/android-16",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "version/android-samsung",
+      "color": "91E891",
+      "description": ""
+    },
+    {
+      "name": "version/ios-15",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "version/ios-16",
+      "color": "AE52BF",
+      "description": ""
+    },
+    {
+      "name": "version/ios-18",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "version/iOS-26",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "version/ios-27",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "version/windows-arm",
+      "color": "aaaaaa",
+      "description": null
+    },
+    {
+      "name": "wasdk-oct-updates",
+      "color": "c5def5",
+      "description": ""
+    },
+    {
+      "name": "xharness",
+      "color": "042FFA",
+      "description": ""
+    },
+    {
+      "name": "xsg",
+      "color": "dab6e2",
+      "description": "Xaml sourceGen"
+    }
+  ],
+  "target": [
+    {
+      "name": "accessibility",
+      "color": "f143ab",
+      "description": "Barrier affecting people with disabilities"
+    },
+    {
+      "name": "area-ai",
+      "color": "e99695",
+      "description": ""
+    },
+    {
+      "name": "area-ai-agents",
+      "color": "5319e7",
+      "description": "Copilot CLI agents, agent skills, AI-assisted development"
+    },
+    {
+      "name": "area-animation",
+      "color": "bfdadc",
+      "description": "Animation, Transitions, Transforms"
+    },
+    {
+      "name": "area-architecture",
+      "color": "f9d0c4",
+      "description": "Issues with code structure, SDK structure, implementation details"
+    },
+    {
+      "name": "area-aspire",
+      "color": "BB4F9D",
+      "description": "Work that has to do with the Aspire integration"
+    },
+    {
+      "name": "area-blazor",
+      "color": "c2e0c6",
+      "description": "Blazor Hybrid / Desktop, BlazorWebView"
+    },
+    {
+      "name": "area-button",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-collectionview",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-compatibility",
+      "color": "B8B8EA",
+      "description": "Issues related to features in the Compatibility Nuget"
+    },
+    {
+      "name": "area-controls",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-controls-activityindicator",
+      "color": "FEF2C0",
+      "description": "ActivityIndicator"
+    },
+    {
+      "name": "area-controls-border",
+      "color": "FEF2C0",
+      "description": "Border"
+    },
+    {
+      "name": "area-controls-button",
+      "color": "FEF2C0",
+      "description": "Button, ImageButton"
+    },
+    {
+      "name": "area-controls-checkbox",
+      "color": "FEF2C0",
+      "description": "CheckBox"
+    },
+    {
+      "name": "area-controls-collectionview",
+      "color": "fbca04",
+      "description": "CollectionView, CarouselView, IndicatorView"
+    },
+    {
+      "name": "area-controls-contextmenu",
+      "color": "FEF2C0",
+      "description": "ContextMenu"
+    },
+    {
+      "name": "area-controls-datepicker",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-controls-datetimepicker",
+      "color": "FEF2C0",
+      "description": "DatePicker, TimePicker"
+    },
+    {
+      "name": "area-controls-dialog",
+      "color": "FEF2C0",
+      "description": ""
+    },
+    {
+      "name": "area-controls-dialogalert",
+      "color": "FEF2C0",
+      "description": "DisplayAlert, dialog"
+    },
+    {
+      "name": "area-controls-editor",
+      "color": "FEF2C0",
+      "description": "Editor"
+    },
+    {
+      "name": "area-controls-entry",
+      "color": "FEF2C0",
+      "description": "Entry"
+    },
+    {
+      "name": "area-controls-flyout",
+      "color": "FEF2C0",
+      "description": "Flyout"
+    },
+    {
+      "name": "area-controls-flyoutpage",
+      "color": "fbca04",
+      "description": "FlyoutPage"
+    },
+    {
+      "name": "area-controls-frame",
+      "color": "FEF2C0",
+      "description": "Frame"
+    },
+    {
+      "name": "area-controls-general",
+      "color": "FEF2C0",
+      "description": "General issues that span multiple controls, or common base classes such as View or Element"
+    },
+    {
+      "name": "area-controls-hybridwebview",
+      "color": "D160DC",
+      "description": "HybridWebView control"
+    },
+    {
+      "name": "area-controls-image",
+      "color": "FEF2C0",
+      "description": "Image control"
+    },
+    {
+      "name": "area-controls-label",
+      "color": "FEF2C0",
+      "description": "Label, Span"
+    },
+    {
+      "name": "area-controls-listview",
+      "color": "0E7B06",
+      "description": "ListView and TableView"
+    },
+    {
+      "name": "area-controls-map",
+      "color": "FEF2C0",
+      "description": "Map / Maps"
+    },
+    {
+      "name": "area-controls-menubar",
+      "color": "FEF2C0",
+      "description": "Desktop MenuBarItems"
+    },
+    {
+      "name": "area-controls-modal",
+      "color": "6858EE",
+      "description": ""
+    },
+    {
+      "name": "area-controls-navigation",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-controls-navigationpage",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-controls-newcontrol",
+      "color": "FEF2C0",
+      "description": "Request to add a new control"
+    },
+    {
+      "name": "area-controls-pages",
+      "color": "FEF2C0",
+      "description": "Page types"
+    },
+    {
+      "name": "area-controls-picker",
+      "color": "FEF2C0",
+      "description": "Picker"
+    },
+    {
+      "name": "area-controls-progressbar",
+      "color": "FEF2C0",
+      "description": "ProgressBar"
+    },
+    {
+      "name": "area-controls-radiobutton",
+      "color": "FEF2C0",
+      "description": "RadioButton, RadioButtonGroup"
+    },
+    {
+      "name": "area-controls-refreshview",
+      "color": "FEF2C0",
+      "description": "RefreshView"
+    },
+    {
+      "name": "area-controls-scrollview",
+      "color": "6D17C0",
+      "description": "ScrollView"
+    },
+    {
+      "name": "area-controls-searchbar",
+      "color": "FEF2C0",
+      "description": "SearchBar control"
+    },
+    {
+      "name": "area-controls-shell",
+      "color": "57F90B",
+      "description": "Shell Navigation, Routes, Tabs, Flyout"
+    },
+    {
+      "name": "area-controls-slider",
+      "color": "FEF2C0",
+      "description": "Slider"
+    },
+    {
+      "name": "area-controls-stepper",
+      "color": "FEF2C0",
+      "description": "Stepper"
+    },
+    {
+      "name": "area-controls-swipeview",
+      "color": "FEF2C0",
+      "description": "SwipeView"
+    },
+    {
+      "name": "area-controls-switch",
+      "color": "FEF2C0",
+      "description": "Switch"
+    },
+    {
+      "name": "area-controls-tabbedpage",
+      "color": "1d76db",
+      "description": "TabbedPage"
+    },
+    {
+      "name": "area-controls-titlebar",
+      "color": "39AA15",
+      "description": ""
+    },
+    {
+      "name": "area-controls-titleview",
+      "color": "FEF2C0",
+      "description": "TitleView"
+    },
+    {
+      "name": "area-controls-toolbar",
+      "color": "FEF2C0",
+      "description": "ToolBar"
+    },
+    {
+      "name": "area-controls-twopaneview",
+      "color": "FEF2C0",
+      "description": "TwoPaneView / DualScreen"
+    },
+    {
+      "name": "area-controls-webview",
+      "color": "FEF2C0",
+      "description": "WebView"
+    },
+    {
+      "name": "area-controls-window",
+      "color": "FEF2C0",
+      "description": "Window"
+    },
+    {
+      "name": "area-core",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-core-dispatching",
+      "color": "03DE6B",
+      "description": "Main/UI threads, IDispatcher, IDispatcherTimer"
+    },
+    {
+      "name": "area-core-hosting",
+      "color": "78FD5A",
+      "description": "Extensions / Hosting / AppBuilder / Startup"
+    },
+    {
+      "name": "area-core-lifecycle",
+      "color": "d7bbf7",
+      "description": "XPlat and Native UIApplicationDelegate/Activity/Window lifecycle events"
+    },
+    {
+      "name": "area-core-platform",
+      "color": "3A6203",
+      "description": "Integration with platforms"
+    },
+    {
+      "name": "area-docs",
+      "color": "0075ca",
+      "description": "Conceptual docs, API docs, Samples"
+    },
+    {
+      "name": "area-drawing",
+      "color": "efbeae",
+      "description": "Shapes, Borders, Shadows, Graphics, BoxView, custom drawing"
+    },
+    {
+      "name": "area-epic",
+      "color": "52CCB2",
+      "description": ""
+    },
+    {
+      "name": "area-essentials",
+      "color": "D4C5F9",
+      "description": "Essentials: Device, Display, Connectivity, Secure Storage, Sensors, App Info"
+    },
+    {
+      "name": "area-essentials-connectivity",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-devicedisplay",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-email",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-filepicker",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-geolocation",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-hapticfeedback",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-mediapicker",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-permissions",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-preferences",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-securestorage",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-share",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-texttospeech",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-essentials-webauth",
+      "color": "aaaaaa",
+      "description": ""
+    },
+    {
+      "name": "area-fonts",
+      "color": "0e8a16",
+      "description": "Custom fonts and Font related API's"
+    },
+    {
+      "name": "area-gestures",
+      "color": "9087F3",
+      "description": "Gesture types"
+    },
+    {
+      "name": "area-graphics",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-image",
+      "color": "fccf97",
+      "description": "Image loading, sources, caching"
+    },
+    {
+      "name": "area-infrastructure",
+      "color": "c5def5",
+      "description": "CI, Maestro / Coherency, upstream dependencies/versions"
+    },
+    {
+      "name": "area-keyboard",
+      "color": "5FFB40",
+      "description": "Keyboard, soft keyboard"
+    },
+    {
+      "name": "area-label",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-layout",
+      "color": "b2ce37",
+      "description": "StackLayout, GridLayout, ContentView, AbsoluteLayout, FlexLayout, ContentPresenter"
+    },
+    {
+      "name": "area-localization",
+      "color": "476B82",
+      "description": "Localization and globalization issues"
+    },
+    {
+      "name": "area-navigation",
+      "color": "4149bf",
+      "description": "NavigationPage"
+    },
+    {
+      "name": "area-onboarding",
+      "color": "1CF2BF",
+      "description": ""
+    },
+    {
+      "name": "area-picker",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-progressbar",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-publishing",
+      "color": "2AB32B",
+      "description": "Issues with the app packaging/publishing process (ipk/apk/msix/trimming)"
+    },
+    {
+      "name": "area-refreshview",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-resizetizer",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-runtime",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-safearea",
+      "color": "ebbf66",
+      "description": "Issues/PRs that have to do with the SafeArea functionality"
+    },
+    {
+      "name": "area-setup",
+      "color": "5E9DF6",
+      "description": "Installation, setup, requirements, maui-check, workloads, platform support"
+    },
+    {
+      "name": "area-sfi",
+      "color": "d4c5f9",
+      "description": "Issues related with SFI work"
+    },
+    {
+      "name": "area-shell",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-single-project",
+      "color": "dcea59",
+      "description": "Splash Screen, Multi-Targeting, MauiFont, MauiImage, MauiAsset, Resizetizer"
+    },
+    {
+      "name": "area-templates",
+      "color": "9B3588",
+      "description": "Project templates, Item Templates for Blazor and MAUI"
+    },
+    {
+      "name": "area-testing",
+      "color": "3D6C4F",
+      "description": "Unit tests, device tests"
+    },
+    {
+      "name": "area-theme",
+      "color": "B8777C",
+      "description": "Themes, theming"
+    },
+    {
+      "name": "area-tooling",
+      "color": "f7996a",
+      "description": "XAML & C# Hot Reload, XAML Editor, Live Visual Tree, Live Preview, Debugging"
+    },
+    {
+      "name": "area-tooltips",
+      "color": "5319e7",
+      "description": ""
+    },
+    {
+      "name": "area-webview",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-windows",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "area-xaml",
+      "color": "FEF2C0",
+      "description": "XAML, CSS, Triggers, Behaviors"
+    },
+    {
+      "name": "bug",
+      "color": "d73a4a",
+      "description": "Something isn't working"
+    },
+    {
+      "name": "documentation",
+      "color": "0075ca",
+      "description": "Improvements or additions to documentation"
+    },
+    {
+      "name": "duplicate",
+      "color": "cfd3d7",
+      "description": "This issue or pull request already exists"
+    },
+    {
+      "name": "enhancement",
+      "color": "a2eeef",
+      "description": "New feature or request"
+    },
+    {
+      "name": "good first issue",
+      "color": "7057ff",
+      "description": "Good for newcomers"
+    },
+    {
+      "name": "help wanted",
+      "color": "008672",
+      "description": "Extra attention is needed"
+    },
+    {
+      "name": "invalid",
+      "color": "e4e669",
+      "description": "This doesn't seem right"
+    },
+    {
+      "name": "platform/android",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "platform/ios",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "platform/linux",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "platform/maccatalyst",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "platform/macos",
+      "color": "02E17C",
+      "description": "macOS / Mac Catalyst"
+    },
+    {
+      "name": "platform/tizen",
+      "color": "02E17C",
+      "description": "Samsung Tizen Devices (TV)"
+    },
+    {
+      "name": "platform/tvos",
+      "color": "ededed",
+      "description": ""
+    },
+    {
+      "name": "platform/windows",
+      "color": "02E17C",
+      "description": ""
+    },
+    {
+      "name": "question",
+      "color": "d876e3",
+      "description": "Further information is requested"
+    },
+    {
+      "name": "t/bug",
+      "color": "d73a4a",
+      "description": "Something isn't working"
+    },
+    {
+      "name": "wontfix",
+      "color": "ffffff",
+      "description": "This will not be worked on"
+    }
+  ]
+}
