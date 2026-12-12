@@ -1541,6 +1541,11 @@
       "description": "WinUI / Project Reunion"
     },
     {
+      "name": "perf/allocations-audit",
+      "color": "D4C5F9",
+      "description": "Findings from the 2026 allocation audit (see .github/instructions/allocations.instructions.md)"
+    },
+    {
       "name": "perf/app-size",
       "color": "fbca04",
       "description": "Application Size / Trimming (sub: perf)"
@@ -2094,6 +2099,16 @@
       "name": "s/autopilot-needs-maintainer-decision",
       "color": "B60205",
       "description": "MAUI Autopilot stopped: a maintainer needs to decide how to continue"
+    },
+    {
+      "name": "s/autopilot-paused",
+      "color": "C5DEF5",
+      "description": "MAUI Autopilot paused; /review autopilot resumes"
+    },
+    {
+      "name": "s/autopilot-queued",
+      "color": "EDEDED",
+      "description": "MAUI Autopilot: waiting for a free loop slot"
     },
     {
       "name": "s/autopilot-rate-limited",
