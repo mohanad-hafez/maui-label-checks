@@ -2101,6 +2101,16 @@
       "description": "MAUI Autopilot stopped: a maintainer needs to decide how to continue"
     },
     {
+      "name": "s/autopilot-paused",
+      "color": "C5DEF5",
+      "description": "MAUI Autopilot paused; /review autopilot resumes"
+    },
+    {
+      "name": "s/autopilot-queued",
+      "color": "EDEDED",
+      "description": "MAUI Autopilot: waiting for a free loop slot"
+    },
+    {
       "name": "s/autopilot-rate-limited",
       "color": "FEF2C0",
       "description": "MAUI Autopilot: waiting for the Copilot API rate limit to clear"
